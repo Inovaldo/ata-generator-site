@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Como o ATA Generator usa dados de conta, atas, Google Agenda e compras Pix.">
+<title>Política de privacidade | ATA Generator</title>
+<link rel="icon" href="./ata_icon.png">
+<style>
+:root { color-scheme: light; font-family: system-ui, sans-serif; background: #f2f7f3; color: #17332a; }
+body { margin: 0; }
+main { width: min(43rem, 100% - 2.5rem); margin: 0 auto; padding-block: 2.5rem 4rem; }
+h1 { font-size: clamp(2rem, 6vw, 3.25rem); line-height: 1.12; }
+h2 { font-size: 1.35rem; margin-top: 2rem; }
+p { line-height: 1.65; }
+a { color: #135c45; text-underline-offset: .18em; overflow-wrap: anywhere; }
+.date { color: #486158; }
+</style>
+</head>
+<body>
+<main>
+<nav aria-label="Navegação do site"><a href="./">ATA Generator</a></nav>
+<h1>Política de privacidade</h1>
+<p class="date">Atualizada em 3 de dezembro de 2026</p>
+<p>Esta política descreve como o ATA Generator, aplicativo Android desenvolvido por Ivanaldo Silva, trata os dados usados para criar atas de reunião, acompanhar prazos e comprar créditos.</p>
+
+<h2>Conta e saldo</h2>
+<p>Ao entrar com Google, o serviço valida o token de identificação e usa o endereço de e-mail e o identificador da Conta do Google para reconhecer sua conta. Se você cria uma conta com senha, o serviço usa seu nome de usuário, o e-mail informado para compras Pix e uma representação criptográfica da senha. O servidor também mantém a situação da conta, o saldo e o histórico de uso de créditos.</p>
+
+<h2>Atas e transcrição</h2>
+<p>As atas são salvas no aparelho. Quando você usa transcrição ou resumo, trechos de áudio ou texto são enviados pela API do ATA Generator à OpenAI para gerar o resultado solicitado. O serviço mantém temporariamente o resultado de operações concluídas por até 30 dias, com limpeza periódica, para devolver o mesmo resultado em caso de reenvio. O app permite excluir atas no aparelho e compartilhar uma ata pelo menu de compartilhamento do Android.</p>
+
+<h2>Google Agenda</h2>
+<p>Se você entrou com Google e autorizou o acesso ao Google Agenda, o app pode criar eventos no seu calendário principal para a próxima reunião e para prazos de ações sob sua responsabilidade. O Android envia ao Google o título da ação ou do compromisso, o título da reunião, a data e a hora quando aplicável e um identificador para evitar duplicatas. A permissão é usada para criar esses eventos. O ATA Generator não importa sua lista de eventos nem envia os dados do Google Agenda aos serviços de transcrição, resumo ou pagamento.</p>
+<p>O uso e a transferência de informações recebidas das APIs do Google seguem a <a href="https://developers.google.com/terms/api-services-user-data-policy">Política de Dados do Usuário dos Serviços de API do Google</a>, incluindo os requisitos de Uso Limitado. Você pode revogar o acesso na <a href="https://myaccount.google.com/connections">página de conexões da sua Conta do Google</a>. Eventos já criados podem ser gerenciados no Google Agenda.</p>
+
+<h2>Pix, hospedagem e recibos</h2>
+<p>A API e seu banco de dados são hospedados pela Cloudflare. O Mercado Pago recebe o e-mail do comprador, o valor e os identificadores necessários para gerar e confirmar o Pix. O ATA Generator registra o pedido, o status do pagamento, os créditos e os dados do recibo para manter o histórico e evitar créditos em duplicidade. O pagamento é realizado no seu aplicativo bancário.</p>
+
+<h2>Contato e solicitações sobre seus dados</h2>
+<p>Para pedir acesso, correção ou exclusão de dados da sua conta, entre em contato com Ivanaldo Silva pelo endereço de suporte <a href="mailto:pereivap@gmail.com">pereivap@gmail.com</a>. Informe seu nome de usuário ou o e-mail associado à conta.</p>
+</main>
+</body>
+</html>
